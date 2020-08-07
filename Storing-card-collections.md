@@ -1,0 +1,4 @@
+# How to store card collections in PCC
+Cards can be stored from the Set tab. After opening a drawer a list of sets will appear and you can click on a set to view the cards in it. From there, a user can toggle edit mode to add or remove cards. A user can also put on several sorting filters to better view their collection. Clicking on a card will open up the detailed card view and a user can view a card more closely and read its attacks. A user may also choose to take a custom photo of their card and have it be displayed. After opening a drawer, a user may alternatively select to press the stats button. There, a user can view statistics about their collection (how many cards they have, what rarities they have, etc.). At the bottom a list of all the cards the user has yet to obtain is available as well.
+
+![](https://github.com/SirPantoja/PokemonCatchersCatalogue/blob/master/Storage.gif)
